@@ -1,0 +1,150 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+}
+
+.todo-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Input and button */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #0072ff;
+  border-radius: 8px;
+  outline: none;
+}
+
+#addBtn {
+  padding: 10px 15px;
+  background: #0072ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addBtn:hover {
+  background: #0057cc;
+}
+
+/* Task List */
+#taskList {
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7f7;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.task.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Task buttons */
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.complete-btn {
+  background: #28a745;
+  color: white;
+}
+.complete-btn:hover {
+  background: #218838;
+}
+
+.edit-btn {
+  background: #ffc107;
+  color: #333;
+}
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+.delete-btn:hover {
+  background: #b02a37;
+}
+/* Existing styles stay the same... */
+
+.task-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 8px;
+  background: #f1f1f1;
+  border-radius: 8px;
+}
+
+.task-stats p {
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .todo-container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .todo-input {
+    flex-direction: column;
+  }
+
+  #addBtn {
+    width: 100%;
+  }
+}
